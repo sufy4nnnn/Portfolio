@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <title>I’m Sufyan — Cartoon Portfolio</title>
+    <meta
+      name="claude:search"
+      content="Sufyan's cartoon-style developer portfolio with a 3D avatar, code symbols and text that rises on scroll. Shows skills, projects and contact."
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Inter:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <svg width="0" height="0" style="position: absolute">
+      <symbol id="code" viewBox="0 0 24 24">
+        <path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16" />
+      </symbol>
+      <symbol id="pen" viewBox="0 0 24 24"><path d="M4 20l4-1L20 7l-3-3L5 16zM14 7l3 3" /></symbol>
+      <symbol id="play" viewBox="0 0 24 24">
+        <rect x="3" y="5" width="18" height="14" rx="3" />
+        <path d="M10 9l5 3-5 3z" />
+      </symbol>
+      <symbol id="sys" viewBox="0 0 24 24">
+        <path d="M9 3h6v5H9zM3 16h6v5H3zM15 16h6v5h-6zM12 8v4M6 16v-4h12v4" />
+      </symbol>
+      <symbol id="mail" viewBox="0 0 24 24">
+        <rect x="3" y="5" width="18" height="14" rx="2" />
+        <path d="M3 7l9 6 9-6" />
+      </symbol>
+    </svg>
+    <div id="ld" data-lenis-prevent>
+      <div id="lap">
+        <div id="scr">
+          <div id="in">
+            <span>&lt;/&gt;</span>
+            <div id="bar"><i id="fill"></i></div>
+            <span id="pc">0%</span>
+          </div>
+        </div>
+        <div id="base"></div>
+      </div>
+    </div>
+    <nav>
+      <a href="#top"
+        ><svg class="i"><use href="#code" /></svg> Sufyan</a
+      >
+      <div>
+        <a href="#about">About</a><a href="#work">Projects</a><a href="#contact">Contact</a>
+      </div>
+    </nav>
+    <section class="hero" id="top">
+      <h1 class="up words">I’m Sufyan</h1>
+      <svg id="av" viewBox="150 0 860 864" role="img" aria-label="Cartoon avatar of Sufyan">
+        <image width="1152" height="864" href="images/img1.webp" />
+        <clipPath id="e0">
+          <polygon
+            points="496.7,227.0 504.2,218.3 515.0,212.5 526.7,210.8 536.7,214.2 544.2,220.0 548.3,225.8 541.7,228.7 528.3,230.8 513.3,230.8 503.3,229.2"
+          />
+        </clipPath>
+        <g clip-path="url(#e0)">
+          <image class="iris" x="510" y="207" width="28" height="28" href="images/img2.webp" />
+        </g>
+        <clipPath id="e1">
+          <polygon
+            points="610.0,224.2 615.8,215.8 625.0,209.7 638.3,209.2 648.3,212.5 656.7,218.3 661.7,224.2 651.7,227.0 638.3,228.7 623.3,227.5 613.3,226.3"
+          />
+        </clipPath>
+        <g clip-path="url(#e1)">
+          <image class="iris" x="617" y="205" width="28" height="28" href="images/img3.webp" />
+        </g>
+      </svg>
+      <span class="chip" style="left: 8%; top: 52%">&lt;/&gt;</span
+      ><span class="chip" style="left: 16%; top: 76%; animation-delay: -2s">{ }</span>
+      <ul id="sk" class="up" aria-label="Skills">
+        <li style="left: 5%; top: 36%; --d: 18px">
+          <svg class="i"><use href="#code" /></svg>Full Stack Development
+        </li>
+        <li style="left: 2%; top: 52%; --d: -12px; animation-delay: -1s">
+          <svg class="i"><use href="#play" /></svg>Video Editing
+        </li>
+        <li style="left: 7%; top: 68%; --d: 22px; animation-delay: -2s">
+          <svg class="i"><use href="#pen" /></svg>UI/UX Design
+        </li>
+        <li style="right: 6%; top: 36%; --d: -20px; animation-delay: -3s">
+          <svg class="i"><use href="#sys" /></svg>System Design
+        </li>
+        <li style="right: 2%; top: 52%; --d: 14px; animation-delay: -4s">
+          <svg class="i" viewBox="0 0 24 24">
+            <path d="M4 6c0-4 16-4 16 0s-16 4-16 0v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0" /></svg
+          >APIs &amp; Databases
+        </li>
+        <li style="right: 7%; top: 68%; --d: -16px; animation-delay: -5s">
+          <svg class="i" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 10-13h-7z" /></svg>Motion
+          Graphics
+        </li>
+      </ul>
+      <p class="tag up">
+        Full Stack Web Developer &amp; Video Editor<br /><a class="btn" href="#work"
+          >See my projects</a
+        >
+      </p>
+    </section>
+    <section id="about">
+      <h2 class="up words">&lt;About Me /&gt;</h2>
+      <div class="two">
+        <img class="ava up" src="images/img4.webp" alt="Cartoon Sufyan thinking" />
+        <p class="lit">
+          Hi, I’m Sufyan, a full stack web developer. I build the part you see and the part that
+          works behind it. I also edit videos, so I know how to tell a story and keep people
+          watching.
+        </p>
+      </div>
+      <h2 class="line up words">Code is how I build.</h2>
+      <div class="facts">
+        <div class="card up">
+          <svg class="i"><use href="#code" /></svg>
+          <h3>I build</h3>
+          <p>Websites from the first screen to the database behind it.</p>
+        </div>
+        <div class="card up" style="transition-delay: 0.15s">
+          <svg class="i"><use href="#pen" /></svg>
+          <h3>I design</h3>
+          <p>Simple, clear layouts that feel good to use.</p>
+        </div>
+        <div class="card up" style="transition-delay: 0.3s">
+          <svg class="i"><use href="#play" /></svg>
+          <h3>I edit</h3>
+          <p>Videos with clean cuts, good pacing and a clear message.</p>
+        </div>
+      </div>
+      <h2 class="line up words">Story is why people stay.</h2>
+      <p class="lit">
+        Every project starts with one question: what should a visitor feel? Then I plan, design,
+        code and polish until the answer is obvious.
+      </p>
+      <h2 class="line up words">Let’s make something people remember.</h2>
+    </section>
+    <section id="eyes">
+      <div class="slide" data-x="-18">I notice the details.</div>
+      <div class="eyebox">
+        <svg viewBox="0 0 1728 576" role="img" aria-label="Close-up of cartoon Sufyan’s eyes">
+          <image width="1728" height="576" href="images/img5.webp" />
+          <clipPath id="be0">
+            <polygon
+              points="447,351 469,321 511,292 569,281 629,290 675,318 711,361 689,381 629,393 559,397 499,389 465,375"
+            />
+          </clipPath>
+          <g clip-path="url(#be0)">
+            <image class="bi" x="517" y="271" width="132" height="132" href="images/img6.webp" />
+          </g>
+          <clipPath id="be1">
+            <polygon
+              points="1016,363 1038,329 1074,297 1130,282 1196,288 1248,311 1278,349 1248,373 1188,392 1118,394 1058,384 1020,379"
+            />
+          </clipPath>
+          <g clip-path="url(#be1)">
+            <image class="bi" x="1070" y="269" width="132" height="132" href="images/img7.webp" />
+          </g>
+        </svg>
+      </div>
+      <div class="slide o" data-x="18">Every pixel. Every frame.</div>
+      <p class="sub up">If something feels off by one pixel, I will find it.</p>
+    </section>
+    <section id="work">
+      <h2 class="up words">My Work</h2>
+      <p class="sub up">Five projects, five problems, one goal: make it feel good to use.</p>
+      <article class="pj" style="--i: 0">
+        <div class="pc">
+          <div class="shot"><img src="images/img8.webp" alt="Nova Calc screenshot" /></div>
+          <div class="info">
+            <span class="num">01</span>
+            <div>
+              <small>Calculator app</small>
+              <h3>Nova Calc</h3>
+              <p>A clean, glassy calculator with smooth buttons and a theme switch.</p>
+            </div>
+            <ul>
+              <li>Theme switch</li>
+              <li>Clean UI</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+      <article class="pj" style="--i: 1">
+        <div class="pc">
+          <div class="shot"><img src="images/img9.webp" alt="WeatherWave screenshot" /></div>
+          <div class="info">
+            <span class="num">02</span>
+            <div>
+              <small>Weather app</small>
+              <h3>WeatherWave</h3>
+              <p>Search a city and see today’s weather with a 5-day forecast.</p>
+            </div>
+            <ul>
+              <li>City search</li>
+              <li>Forecast</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+      <article class="pj" style="--i: 2">
+        <div class="pc">
+          <div class="shot"><img src="images/img10.webp" alt="Sufi’s Fast Food screenshot" /></div>
+          <div class="info">
+            <span class="num">03</span>
+            <div>
+              <small>Restaurant website</small>
+              <h3>Sufi’s Fast Food</h3>
+              <p>Taste you’ll never forget, with a menu, cart, reviews and sign up.</p>
+            </div>
+            <ul>
+              <li>Menu</li>
+              <li>Cart</li>
+              <li>Login</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+      <article class="pj" style="--i: 3">
+        <div class="pc">
+          <div class="shot"><img src="images/img11.webp" alt="Al-Bahar Spices screenshot" /></div>
+          <div class="info">
+            <span class="num">04</span>
+            <div>
+              <small>Online spice shop</small>
+              <h3>Al-Bahar Spices</h3>
+              <p>Masalas, coffee and tea with prices in OMR, size choice and checkout.</p>
+            </div>
+            <ul>
+              <li>Shop</li>
+              <li>Cart</li>
+              <li>Checkout</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+      <article class="pj" style="--i: 4">
+        <div class="pc">
+          <div class="shot"><img src="images/img12.webp" alt="Alberto Watch screenshot" /></div>
+          <div class="info">
+            <span class="num">05</span>
+            <div>
+              <small>Luxury watch store</small>
+              <h3>Alberto Watch</h3>
+              <p>
+                A watch store where the watch breaks apart and comes back together as you scroll.
+              </p>
+            </div>
+            <ul>
+              <li>3D scroll</li>
+              <li>Cart</li>
+              <li>Brands</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+      <h2 class="line up words">Every project taught me something new.</h2>
+      <h2 class="line up words">The next one could be yours.</h2>
+    </section>
+    <section class="end" id="contact">
+      <h2 class="up words">Let’s build something</h2>
+      <p class="sub up">Have an idea, a website or a video in mind? Tell me about it.</p>
+      <div class="cg up">
+        <div class="floaty">
+          <img
+            class="leaner"
+            src="images/img13.webp"
+            alt="Cartoon Sufyan leaning on the contact form"
+          />
+          <form id="cf">
+            <label>Your name<input name="n" required autocomplete="name" /></label
+            ><label>Your email<input name="e" type="email" required autocomplete="email" /></label
+            ><label>Your message<textarea name="m" rows="5" required></textarea></label>
+            <button class="btn" type="submit">
+              <svg class="i"><use href="#mail" /></svg> Send message
+            </button>
+          </form>
+        </div>
+      </div>
+      <h2 class="line up words">Good things start with a hello.</h2>
+    </section>
+    <footer id="ft">
+      <div class="mq" aria-hidden="true"><div id="tk"></div></div>
+      <div class="fw">
+        <p class="sub up" style="margin-bottom: 0">Thanks for scrolling all the way down.</p>
+        <h2 class="up words">Sufyan</h2>
+        <p class="up">Full Stack Web Developer &amp; Video Editor</p>
+        <nav
+          class="fl up"
+          aria-label="Footer"
+          style="position: static; background: none; padding: 0"
+        >
+          <a href="#about">About</a><a href="#work">Projects</a><a href="#contact">Contact</a
+          ><a href="#">GitHub ↗</a><a href="#">LinkedIn ↗</a><a href="#">Instagram ↗</a>
+        </nav>
+        <div class="fb">
+          <span>&lt;/&gt; © 2026 Sufyan. All rights reserved.</span
+          ><a class="btn" href="#top">↑ Back to top</a>
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+    <canvas id="gl" aria-hidden="true"></canvas>
+    <div id="prog" aria-hidden="true"></div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
